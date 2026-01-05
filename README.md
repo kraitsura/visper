@@ -1,6 +1,6 @@
 # Visper
 
-P2P Decentralized Encrypted Messaging CLI
+This is my fully hand-coded practice repo for learning Rust. P2P Decentralized Encrypted Messaging CLI
 
 ## Project Structure
 
